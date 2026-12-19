@@ -1,6 +1,6 @@
-# StatLens: ML Experimentation Toolkit
+# FitTest: ML Experimentation Toolkit
 
-StatLens is an interactive machine learning platform that lets you upload a CSV, profile your data visually, train models with live hyperparameter tuning, compare experiments, and export a polished Excel report. Designed for rapid experimentation and streamlined ML workflow.
+FitTest is an interactive machine learning platform that lets you upload a CSV, profile your data visually, train models with live hyperparameter tuning, compare experiments, and export a polished Excel report. Designed for rapid experimentation and streamlined ML workflow.
 
 ---
 
